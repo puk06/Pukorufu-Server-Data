@@ -1,6 +1,63 @@
 {
     "Releases": [
         {
+            "Version": "2.14.0-beta.1",
+            "ReleaseDate": "2026-12-11",
+            "ChangeLogs": {
+                "Added": [],
+                "Fixed": [
+                    "Write absolute thumbnail path in csv ImagePath column by @puk06"
+                ],
+                "Changed": [
+                    "Update Avalonia, ReactiveUI, and SharpCompress packages by @puk06",
+                    "Fix CodeFactor security findings by @puk06",
+                    "Verify SkiaSharp native library version by @puk06",
+                    "Cache file category rules in FileCategorizer by @puk06",
+                    "Avoid redundant path cache population on file open by @puk06",
+                    "Add blank lines before XML documentation comments by @puk06",
+                    "Optimize current item file search by @puk06",
+                    "Avoid intermediate list materialization in navigation views by @puk06",
+                    "Add AppImage builds for linux-x64 and linux-arm64 by @puk06",
+                    "Bump version to 2.14.0-beta.1 by @puk06"
+                ]
+            },
+            "ReleaseUrl": "https://github.com/puk06/VRC-Avatar-Explorer/releases/tag/v2.14.0-beta.1",
+            "DownloadUrls": {
+                "flatpak-aarch64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/com.github.puk06.vrc_avatar_explorer-aarch64.flatpak",
+                    "Sha256": "66b79368ecd72abf33d8281f9555dc199bcbe201d7638edc15c6f7c93eedbf57"
+                },
+                "flatpak-x86_64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/com.github.puk06.vrc_avatar_explorer-x86_64.flatpak",
+                    "Sha256": "a7cb736cea9476a2b9ea5eb06fd6daa0e5c861f30e722927cf3334bf51ead235"
+                },
+                "linux-arm64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/VRC-Avatar-Explorer_2.14.0-beta.1-linux-arm64.tar.gz",
+                    "Sha256": "e24cd18ee01ce8419495155fb6336e8e0e6588697597039d82f4a1470d1da7c0"
+                },
+                "linux-musl-x64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/VRC-Avatar-Explorer_2.14.0-beta.1-linux-musl-x64.tar.gz",
+                    "Sha256": "45b3f9643926da54a99a57f7e9925dc599c5973e2efe1115cfd7bc84a3683ae2"
+                },
+                "linux-x64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/VRC-Avatar-Explorer_2.14.0-beta.1-linux-x64.tar.gz",
+                    "Sha256": "66b8f56540c523dea2ff199edb7a2876c01a3b00cde908fea5ec62e557a5b3c7"
+                },
+                "osx-arm64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/VRC-Avatar-Explorer_2.14.0-beta.1-osx-arm64.zip",
+                    "Sha256": "7ec75c2a40482bf6f9169402d864c6d9e55a703e33a7555f2d36f36e83a87a00"
+                },
+                "win-arm64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/VRC-Avatar-Explorer_2.14.0-beta.1-win-arm64_setup.exe",
+                    "Sha256": "72e8fbab797d4e49346ed96b21ee6cbe54e7fbb06becb4828dee9ab5bd09a149"
+                },
+                "win-x64": {
+                    "Url": "https://github.com/puk06/VRC-Avatar-Explorer/releases/download/v2.14.0-beta.1/VRC-Avatar-Explorer_2.14.0-beta.1-win-x64_setup.exe",
+                    "Sha256": "97e7496e515be8c185e4fa21715f1e95c351d880e5c1fbf6ab4d3d47f49d1b1e"
+                }
+            }
+        },
+        {
             "Version": "2.14.0-beta.0",
             "ReleaseDate": "2026-11-27",
             "ChangeLogs": {
