@@ -107,7 +107,9 @@ function extractDownloadUrls(assets, tagName) {
     const platformPatterns = [
         { key: "flatpak-aarch64", pattern: /com\.github\.puk06\.vrc_avatar_explorer-aarch64\.flatpak$/ },
         { key: "flatpak-x86_64", pattern: /com\.github\.puk06\.vrc_avatar_explorer-x86_64\.flatpak$/ },
+        { key: "linux-arm64-appimage", pattern: new RegExp(`VRC-Avatar-Explorer_${escapeRegex(version)}-linux-arm64\\.AppImage$`) },
         { key: "linux-arm64", pattern: new RegExp(`VRC-Avatar-Explorer_${escapeRegex(version)}-linux-arm64\\.tar\\.gz$`) },
+        { key: "linux-x64-appimage", pattern: new RegExp(`VRC-Avatar-Explorer_${escapeRegex(version)}-linux-x64\\.AppImage$`) },
         { key: "linux-musl-x64", pattern: new RegExp(`VRC-Avatar-Explorer_${escapeRegex(version)}-linux-musl-x64\\.tar\\.gz$`) },
         { key: "linux-x64", pattern: new RegExp(`VRC-Avatar-Explorer_${escapeRegex(version)}-linux-x64\\.tar\\.gz$`) },
         { key: "osx-arm64", pattern: new RegExp(`VRC-Avatar-Explorer_${escapeRegex(version)}-osx-arm64\\.zip$`) },
