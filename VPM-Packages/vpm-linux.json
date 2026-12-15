@@ -1,0 +1,26 @@
+{
+    "name": "Pukorufu Linux Packages",
+    "packages": {
+        "net.puk06.unitypackage-opener": {
+            "versions": {
+                "1.0.0": {
+                    "name": "net.puk06.unitypackage-opener",
+                    "displayName": "UnityPackage Opener Bridge",
+                    "version": "1.0.0",
+                    "vpmDependencies": {},
+                    "author": {
+                        "name": "Pukorufu",
+                        "url": "https://github.com/puk06",
+                        "email": "pukorufu@pukosrv.net"
+                    },
+                    "unity": "2022.3",
+                    "description": "Editor bridge for UnityPackage Opener. Tells the desktop app which Unity projects are running and asks the editor to refresh the AssetDatabase after a .unitypackage has been imported.",
+                    "url": "https://download.pukosrv.net/unitypackage-opener-bridge.zip?"
+                }
+            }
+        }
+    },
+    "author": "Pukorufu",
+    "id": "net.puk06.vpm",
+    "url": "https://vpm-linux.pukosrv.net/"
+}
